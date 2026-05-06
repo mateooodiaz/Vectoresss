@@ -1,0 +1,31 @@
+import numpy as np
+
+
+A = np.array([3, 4])
+B = np.array([1, 2])
+
+
+R = A + B
+
+
+mod_A = np.linalg.norm(A)
+mod_B = np.linalg.norm(B)
+mod_R = np.linalg.norm(R)
+
+
+producto_punto = np.dot(A, B)
+
+cos_theta = producto_punto / (mod_A * mod_B)
+angulo_rad = np.arccos(cos_theta)
+angulo_deg = np.degrees(angulo_rad)
+
+
+print("Vector A:", A)
+print("Vector B:", B)
+print("\n--- RESULTADOS ---")
+print("Vector resultante R = A + B:", R)
+print("Módulo de A:", mod_A)
+print("Módulo de B:", mod_B)
+print("Módulo de R:", mod_R)
+print("Producto punto A·B:", producto_punto)
+print("Ángulo entre A y B (grados):", angulo_deg)
